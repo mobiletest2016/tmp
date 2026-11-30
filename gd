@@ -1,2 +1,9 @@
-https://drive.google.com/file/d/1pNE7iN4ge2eX3Rhs09XoKzSgC3synX3i/view?usp=sharing
-
+Fetch on another machine
+Fresh clone (repo is public):
+git lfs install
+git clone https://github.com/mobiletest2016/tmp.git
+cd tmp
+git lfs pull
+Existing clone:
+git lfs install
+git lfs pull
